@@ -17,7 +17,7 @@
 	"dependencies": {
 		"commander": "14.0.0",
 		"json5": "^2.2.1",
-		"zx": "8.5.5"
+		"zx": "8.8.5"
 	},
 	"devDependencies": {
 		"typescript": "5.8.3",
